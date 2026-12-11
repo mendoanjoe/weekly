@@ -10,6 +10,7 @@ Silakan kirim kontribusi artikel/perangkat lunak/sumber daya melalui [issue](htt
 
 **Desember**
 
+- Edisi 423: [密码学发生了什么事](docs/issue-423.md)
 - Edisi 422: [Anthropic 员工怎么看待 AI](docs/issue-422.md)
 
 **November**
